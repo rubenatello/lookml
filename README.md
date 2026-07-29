@@ -2,7 +2,7 @@
 
 A small but sturdy Looker project for **Side Quest Supply Co.**, a fictional outdoor retailer with a better name than `demo_account_01`. It models Google Ads delivery alongside attributed e-commerce outcomes, then turns the result into an executive dashboard.
 
-Built by [Ruben](https://github.com/rubenatello) as a portfolio-sized example: small enough to explain without hand-waving, but complete enough to show grain, joins, reusable metrics, tests, and a dashboard that someone might actually open on a Monday morning.
+Built by [Ruben](https://github.com/rubenatello) (yeah, I just referred to myself in the third person online, almost inception like) as a portfolio-sized example: small enough to explain without hand-waving, but complete enough to show grain, joins, reusable metrics, tests, and a dashboard that someone might actually open on a Monday morning.
 
 > The shop is fictional. The numbers are made up. The modeling choices are very much on purpose.
 
