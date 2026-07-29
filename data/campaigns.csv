@@ -1,0 +1,9 @@
+campaign_id,campaign_name,account_name,channel,campaign_type,funnel_stage,geo_target,status,start_date,daily_budget,target_roas
+cmp_brand_search,US | Search | Brand,Side Quest Supply Co. | US,Paid Search,Search,Conversion,United States,Enabled,2024-01-01,500.00,8.0
+cmp_nonbrand_search,US | Search | Trail Gear,Side Quest Supply Co. | US,Paid Search,Search,Prospecting,United States,Enabled,2024-01-01,1000.00,4.0
+cmp_pmax_shopping,US | PMax | Everyday Adventure,Side Quest Supply Co. | US,Performance Max,Performance Max,Full Funnel,United States,Enabled,2024-01-01,1600.00,5.2
+cmp_youtube_prospecting,US | YouTube | Take the Scenic Route,Side Quest Supply Co. | US,YouTube,Video,Awareness,United States,Enabled,2024-01-01,750.00,1.5
+cmp_display_retargeting,US | Display | Still Thinking?,Side Quest Supply Co. | US,Display,Display,Retargeting,United States,Enabled,2024-01-01,600.00,3.5
+cmp_demand_gen,US | Demand Gen | New Trail Buddies,Side Quest Supply Co. | US,Demand Gen,Demand Gen,Prospecting,United States,Enabled,2024-01-01,650.00,2.4
+cmp_pmax_seasonal,US | PMax | Campfire Season,Side Quest Supply Co. | US,Performance Max,Performance Max,Seasonal,United States,Enabled,2024-01-01,1800.00,5.0
+cmp_competitor_search,US | Search | Competitors,Side Quest Supply Co. | US,Paid Search,Search,Conquest,United States,Enabled,2024-01-01,650.00,2.2
