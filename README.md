@@ -103,7 +103,7 @@ erDiagram
     }
     DAILY_CAMPAIGN_PERFORMANCE {
         date date PK
-        string campaign_id PK_FK
+        string campaign_id PK, FK
         integer impressions
         integer clicks
         numeric spend
